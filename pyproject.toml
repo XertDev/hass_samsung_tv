@@ -6,12 +6,11 @@ authors = ["Xert <xertdev@gmail.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = ">=3.12,<3.13"
+python = ">=3.13.2,<3.14"
 websocket-client = "^1.8.0"
-samsungtvws = "^2.6.0"
 
-[tool.poetry.dev-dependencies]
-homeassistant = "^2024.8.3"
+[tool.poetry.group.dev.dependencies]
+homeassistant = "^2025.6.1"
 getmac = "0.9.5"
 
 [build-system]
