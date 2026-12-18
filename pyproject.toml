@@ -11,7 +11,7 @@ websocket-client = "^1.8.0"
 
 [tool.poetry.group.dev.dependencies]
 homeassistant = "^2025.6.1"
-getmac = "0.9.5"
+getmac = "0.9.6"
 
 [build-system]
 requires = ["poetry-core"]
